@@ -1,0 +1,3 @@
+pywebview>=5.3
+# Chỉ dùng khi tạo lại icon bằng tools/make_icon.py (app không import Pillow).
+pillow>=11

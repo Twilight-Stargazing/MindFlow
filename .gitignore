@@ -1,0 +1,22 @@
+# ===== Sản phẩm build (không phải mã nguồn) =====
+dist/
+build/
+
+# ===== Môi trường / thư viện =====
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# ===== Rust =====
+rust/target/
+
+# ===== File tạm & hệ điều hành =====
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# ===== IDE =====
+.vscode/
+.idea/
